@@ -1,0 +1,26 @@
+# Entornos
+.venv/
+.env
+.env.*
+
+# Archivos de configuración locales
+config/settings.yaml
+
+# Datos
+/data/
+*.parquet
+*.csv
+*.xlsx
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.build/
+.eggs/
+dist/
+*.egg-info/
