@@ -1,0 +1,15 @@
+# Copiar este fichero a ``config/settings.yaml`` y rellenar con valores reales.
+api:
+  base_url: "https://datos.ua.es/api/3/action"
+  api_key: "${UA_API_KEY:-}"  # Clave proporcionada para conjuntos privados
+  timeout_seconds: 60
+
+database:
+  driver: "postgresql+psycopg2"
+  host: "<nombre_servidor>.postgres.database.azure.com"
+  port: 5432
+  database: "ua_energy"
+  username: "ua_energy_admin"
+  password: "<contraseña-segura>"
+
+telemetry_connection_string: "InstrumentationKey=..."  # Azure Application Insights (opcional)
